@@ -1,38 +1,108 @@
-<!doctype html><html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>MabuT — individualūs baldai</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f4efe7;color:#201e1a}a{color:inherit;text-decoration:none}header,section,footer{padding:32px 6%}header{background:#1d1b17;color:white;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.logo{font-size:38px;font-weight:800;letter-spacing:-2px}.gold{color:#e8b839}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.hero{background:#211e19;color:white;display:grid;grid-template-columns:45% 55%;min-height:500px}.intro{padding:clamp(28px,6vw,85px);align-self:center}.hero-media{position:relative;min-width:0;background:#5a4b39}.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 68%}h1{font-size:clamp(44px,6vw,80px);line-height:1.04;letter-spacing:-.05em;margin:20px 0}h2{font-size:clamp(28px,4vw,48px);line-height:1.1;margin:10px 0 24px;letter-spacing:-.035em}h3{margin:0 0 8px}p{margin:0 0 18px}.tag{color:#a87913;font-size:12px;letter-spacing:2px;font-weight:700}.hero .tag,.dark .tag{color:#e8b839}.btn{display:inline-block;background:#e8b839;color:#211e19;padding:14px 20px;font-weight:700;border-radius:4px;margin:6px 6px 6px 0}.outline{background:transparent;color:inherit;border:1px solid currentColor}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.service{border-top:1px solid #c9c0b3;padding-top:18px}.dark{background:#211e19;color:#fff}.gallery-subtitle{margin:32px 0 16px;font-size:clamp(22px,3vw,30px)}.project{background:#38332a;border-radius:8px;overflow:hidden}.project img{width:100%;height:220px;object-fit:cover;display:block;background:#655849}.project div{padding:16px}.project p{font-size:13px;color:#ddd5c9}.about{display:grid;grid-template-columns:1fr 1fr;gap:32px}.contact{background:#29251f;color:white;padding:28px;border-radius:8px}footer{font-size:13px;border-top:1px solid #d5ccbf} @media(max-width:800px){.hero,.about{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.hero-media{aspect-ratio:4/3;max-height:420px}}@media(max-width:450px){.grid{grid-template-columns:1fr}}
-/* Light tonal correction in the portfolio while keeping the source photos intact. */
-.hero-media img { filter: brightness(1.035) saturate(.98); }
-.project img { filter: brightness(1.045) contrast(1.02) saturate(1.02); }
-.project img.photo-dark { filter: brightness(1.09) saturate(1.02); }
-.project img.photo-led { filter: url(#soft-highlights); }
-</style></head><body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <filter id="soft-highlights" color-interpolation-filters="sRGB">
-    <feComponentTransfer>
-      <feFuncR type="table" tableValues="0 .13 .26 .39 .52 .64 .75 .84 .92"/>
-      <feFuncG type="table" tableValues="0 .13 .26 .39 .52 .64 .75 .84 .92"/>
-      <feFuncB type="table" tableValues="0 .13 .26 .39 .52 .64 .75 .84 .92"/>
-    </feComponentTransfer>
-  </filter>
-</svg>
-<header><a class="logo" href="#">MabuT<span class="gold">.</span></a><nav><a href="#apie">Apie mus</a><a href="#paslaugos">Paslaugos</a><a href="#darbai">Darbai</a><a href="#kontaktai">Kontaktai</a><a href="https://www.instagram.com/mabut.baldai/">Instagram</a></nav></header><main><div class="hero"><div class="intro"><div class="tag">INDIVIDUALŪS BALDAI · PROJEKTAVIMAS · GAMYBA</div><h1>Baldai, sukurti <span class="gold">jūsų</span> erdvei.</h1><p>Nuo pirmos idėjos iki paskutinės detalės. Apgalvoti sprendimai namams ir kasdieniam gyvenimui.</p><a class="btn" href="#kontaktai">Aptarkime projektą</a><a class="btn outline" href="#darbai">Žiūrėti darbus</a></div><div class="hero-media"><img src="assets/photos/virtuve-su-rieveta-sala.webp" alt="Šviesi virtuvė su rievėta sala ir šviesiu stalviršiu" width="1200" height="1600" fetchpriority="high"></div></div><section id="paslaugos"><div class="tag">01 / PASLAUGOS</div><h2>Nuo idėjos iki baldo.</h2><div class="grid"><article class="service"><h3>Baldų gamyba</h3><p>Virtuvės, spintos, vonios ir nestandartiniai baldai.</p></article><article class="service"><h3>Projektavimas</h3><p>Individualūs projektai ir 3D vizualizacijos.</p></article><article class="service"><h3>Gamybinė dokumentacija</h3><p>Brėžiniai, detalizacijos ir sąmatos.</p></article><article class="service"><h3>Konsultacijos</h3><p>Medžiagos, furnitūra ir konstrukciniai sprendimai.</p></article></div></section><section class="dark" id="darbai"><div class="tag">02 / DARBŲ GALERIJA</div><h2>Baldai skirtingoms erdvėms</h2>
-<div class="grid">
-<a class="project" href="assets/photos/virtuve-su-lenkta-sala.webp"><img src="assets/photos/virtuve-su-lenkta-sala.webp" alt="" loading="lazy" style="object-position:center 65%"><div><h3>Virtuvė su lenkta sala</h3><p>Užapvalintas stalviršis ir rievėta salos apdaila</p></div></a>
-<a class="project" href="assets/photos/vonios-spintele-su-lentjuostemis.webp"><img src="assets/photos/vonios-spintele-su-lentjuostemis.webp" alt="" loading="lazy"><div><h3>Vonios spintelė su lentjuostėmis</h3><p>Dviejų stalčių spintelė po praustuvu</p></div></a>
-<a class="project" href="assets/photos/spinta-su-lentynu-nisa.webp"><img src="assets/photos/spinta-su-lentynu-nisa.webp" alt="" loading="lazy"><div><h3>Spinta su lentynų niša</h3><p>Uždari fasadai šalia atvirų lentynų</p></div></a>
-<a class="project" href="assets/photos/pakabinama-tv-spintele.webp"><img class="photo-dark" src="assets/photos/pakabinama-tv-spintele.webp" alt="" loading="lazy" style="object-position:center 67%"><div><h3>Pakabinama TV spintelė</h3><p>Tamsūs fasadai ir medžio rašto korpusas</p></div></a>
-<a class="project" href="assets/photos/kampine-virtuve.webp"><img class="photo-led" src="assets/photos/kampine-virtuve.webp" alt="" loading="lazy"><div><h3>Kampinė virtuvė</h3><p>Šviesūs fasadai ir apšviesta darbo zona</p></div></a>
-<a class="project" href="assets/photos/miegamojo-stalciai-ir-lentynos.webp"><img class="photo-dark" src="assets/photos/miegamojo-stalciai-ir-lentynos.webp" alt="" loading="lazy" style="object-position:center 65%"><div><h3>Miegamojo stalčiai ir lentynos</h3><p>Žema spintelė su atvirų lentynų kolona prie lango</p></div></a>
-<a class="project" href="assets/photos/grafito-vonios-baldai.webp"><img class="photo-dark" src="assets/photos/grafito-vonios-baldai.webp" alt="" loading="lazy" style="object-position:center 58%"><div><h3>Grafito spalvos vonios baldai</h3><p>Spintelė po praustuvu ir aukšta spinta šalia</p></div></a>
-<a class="project" href="assets/photos/spinta-su-stalciais.webp"><img src="assets/photos/spinta-su-stalciais.webp" alt="" loading="lazy"><div><h3>Spinta su stalčiais ir lentynomis</h3><p>Tamsūs fasadai ir atskiri skyriai daiktams laikyti</p></div></a>
-<a class="project" href="assets/photos/sviesi-virtuve-su-aukstomis-spintomis.webp"><img class="photo-led" src="assets/photos/sviesi-virtuve-su-aukstomis-spintomis.webp" alt="" loading="lazy"><div><h3>Šviesi virtuvė su aukštomis spintomis</h3><p>Aukštų spintų blokas ir apšviestas stalviršis</p></div></a>
-<a class="project" href="assets/photos/spinta-po-slaitinemis-lubomis.webp"><img src="assets/photos/spinta-po-slaitinemis-lubomis.webp" alt="" loading="lazy" style="object-position:center 58%"><div><h3>Spinta po šlaitinėmis lubomis</h3><p>Prie lubų nuolydžio pritaikyti fasadai ir ištraukiami stalčiai</p></div></a>
-<a class="project" href="assets/photos/paslepta-skalbimo-zona.webp"><img src="assets/photos/paslepta-skalbimo-zona.webp" alt="" loading="lazy" style="object-position:center 60%"><div><h3>Spintoje paslėpta skalbimo zona</h3><p>Skalbyklė ir džiovyklė vienoje aukštoje spintoje</p></div></a>
-<a class="project" href="assets/photos/atvira-lentynu-sistema.webp"><img src="assets/photos/atvira-lentynu-sistema.webp" alt="" loading="lazy"><div><h3>Atvira lentynų sistema</h3><p>Skirtingo pločio lentynos ir uždari skyriai</p></div></a>
-</div>
-<h3 class="gallery-subtitle">Virtuvė ir prieškambaris</h3>
-<div class="grid">
-<a class="project" href="assets/photos/virtuve.webp"><img src="assets/photos/virtuve.webp" alt="" loading="lazy"><div><h3>Virtuvė prieš stalviršio montavimą</h3><p>Spintelių išdėstymas ir atviros lentynos prieš montuojant akmeninį stalviršį.</p></div></a>
-<a class="project" href="assets/photos/virtuves-spintos.webp"><img src="assets/photos/virtuves-spintos.webp" alt="" loading="lazy"><div><h3>Aukštos virtuvės spintos</h3><p>Medžio rašto fasadai ir integruota orkaitė</p></div></a>
-<a class="project" href="assets/photos/atviros-lentynos.webp"><img src="assets/photos/atviros-lentynos.webp" alt="" loading="lazy"><div><h3>Atviros lentynos</h3><p>Tamsių lentynų kolona šalia medžio rašto plokštumos</p></div></a>
-<a class="project" href="assets/photos/prieskambario-spinta.webp"><img src="assets/photos/prieskambario-spinta.webp" alt="" loading="lazy"><div><h3>Prieškambario spinta</h3><p>Vientisi medžio rašto fasadai ir ilgos vertikalios rankenos</p></div></a>
-</div><a class="btn outline" href="https://www.instagram.com/mabut.baldai/">Daugiau darbų Instagram</a></section><section class="about" id="apie"><div><div class="tag">03 / APIE MABUT</div><h2>Funkcionalumas ir charakteris.</h2><p>Projektuojame baldus atsižvelgdami į erdvę, naudojimo įpročius ir individualius poreikius.</p></div><div class="contact" id="kontaktai"><h2>Turite baldo idėją?</h2><p>Susisiekite dėl informacijos apie MabuT projektus.</p><a class="btn" href="mailto:tubabaldai@gmail.com">Susisiekime</a><p><a href="mailto:tubabaldai@gmail.com">tubabaldai@gmail.com</a></p><a href="https://www.instagram.com/mabut.baldai/">@mabut.baldai</a></div></section></main><footer>MabuT · Baldų projektų galerija.</footer></body></html>
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="MabuT projektuoja ir gamina individualius baldus virtuvei, voniai ir kitoms namų erdvėms.">
+  <title>MabuT — individualūs baldai</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#turinys">Pereiti prie turinio</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="MabuT pradžia">MabuT<span>.</span></a>
+    <nav aria-label="Pagrindinis meniu">
+      <a href="#darbai">Darbai</a>
+      <a href="#paslaugos">Paslaugos</a>
+      <a href="#apie">Apie mus</a>
+      <a class="nav-contact" href="#kontaktai">Kontaktai</a>
+    </nav>
+  </header>
+
+  <main id="turinys">
+    <section class="hero wrap" aria-labelledby="pavadinimas">
+      <div class="hero-intro">
+        <p class="eyebrow">Individualūs baldai</p>
+        <h1 id="pavadinimas">Baldai, sukurti<br> jūsų erdvei.</h1>
+        <p class="intro-text">Projektuojame ir gaminame baldus pagal jūsų erdvę, įpročius ir kasdienius poreikius.</p>
+        <div class="actions">
+          <a class="button" href="#kontaktai">Aptarkime projektą</a>
+          <a class="text-link" href="#darbai">Žiūrėti darbus <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/photos/virtuve-su-rieveta-sala.webp" alt="Šviesaus medžio rašto virtuvė su rievėta sala ir šviesiu stalviršiu" width="1200" height="1600" fetchpriority="high">
+        <figcaption><a href="projektai.html?projektas=virtuve-su-rieveta-sala">Virtuvė su rievėta sala <span aria-hidden="true">→</span></a></figcaption>
+      </figure>
+    </section>
+
+    <section class="work-section wrap section" id="darbai" aria-labelledby="darbai-pavadinimas">
+      <div class="section-heading">
+        <h2 id="darbai-pavadinimas">Atrinkti darbai</h2>
+        <a class="text-link" href="projektai.html">Visi projektai <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="featured-grid">
+        <a class="project-card" href="projektai.html?projektas=virtuve-su-rieveta-sala">
+          <div class="card-photo"><img src="assets/photos/virtuve-su-lenkta-sala.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-title"><div><p class="eyebrow">Virtuvė</p><h3>Virtuvė su rievėta sala</h3></div><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="project-card" href="projektai.html?projektas=vonios-spintele-su-lentjuostemis">
+          <div class="card-photo"><img src="assets/photos/vonios-spintele-su-lentjuostemis.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-title"><div><p class="eyebrow">Vonios baldai</p><h3>Spintelė su lentjuostėmis</h3></div><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="project-card" href="projektai.html?projektas=spinta-po-slaitinemis-lubomis">
+          <div class="card-photo"><img src="assets/projektai/spinta-po-slaitinemis-lubomis/4376.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-title"><div><p class="eyebrow">Spintos</p><h3>Spinta po šlaitinėmis lubomis</h3></div><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="project-card" href="projektai.html?projektas=tv-spintele">
+          <div class="card-photo"><img src="assets/photos/pakabinama-tv-spintele.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-title"><div><p class="eyebrow">Svetainės baldai</p><h3>Pakabinama TV spintelė</h3></div><span aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="services section" id="paslaugos" aria-labelledby="paslaugos-pavadinimas">
+      <div class="wrap service-layout">
+        <div>
+          <h2 id="paslaugos-pavadinimas">Nuo idėjos iki baldo</h2>
+          <p>Galime pasirūpinti visu projektu arba padėti konkrečiame jo etape.</p>
+        </div>
+        <dl>
+          <div><dt>Nestandartinių baldų gamyba</dt><dd>Virtuvės, spintos, vonios, svetainės ir kiti baldai pagal jūsų erdvės matmenis.</dd></div>
+          <div><dt>Baldų projektavimas</dt><dd>Išdėstymo sprendimai, individualūs projektai ir 3D vizualizacijos.</dd></div>
+          <div><dt>Sąmatų skaičiavimas</dt><dd>Preliminari arba detali sąmata pagal projekto apimtį, medžiagas ir furnitūrą.</dd></div>
+          <div><dt>Gamybinių detalizacijų rengimas</dt><dd>Brėžiniai, detalių matmenys ir specifikacijos baldų gamybai.</dd></div>
+          <div><dt>Konsultacijos</dt><dd>Padedame pasirinkti medžiagas, furnitūrą ir konstrukcinius sprendimus.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap section about" id="apie" aria-labelledby="apie-pavadinimas">
+      <div class="about-photo"><img src="assets/projektai/virtuve-su-rieveta-sala/1956.webp" alt="Rievėtos virtuvės salos fasadas ir užapvalintas stalviršio kraštas" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="eyebrow">Apie MabuT</p>
+        <h2 id="apie-pavadinimas">Apgalvota iki detalės.</h2>
+        <p>Kiekvieną projektą pradedame nuo erdvės ir to, kaip ja naudojatės. Pagal tai parenkame baldų išdėstymą, medžiagas ir furnitūrą.</p>
+        <a class="text-link" href="#kontaktai">Susisiekime <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="contact section" id="kontaktai" aria-labelledby="kontaktai-pavadinimas">
+      <div class="wrap contact-layout">
+        <h2 id="kontaktai-pavadinimas">Turite baldo idėją?</h2>
+        <div>
+          <p>Parašykite, kokių baldų ieškote. Jei turite matmenis, planą ar įkvėpimo nuotraukų, pridėkite juos prie laiško.</p>
+          <a class="button" href="mailto:tubabaldai@gmail.com?subject=MabuT%20projekto%20u%C5%BEklausa">Rašyti el. paštu <span aria-hidden="true">→</span></a>
+          <a class="email" href="mailto:tubabaldai@gmail.com">tubabaldai@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <a class="brand" href="index.html" aria-label="MabuT pradžia">MabuT<span>.</span></a>
+    <a class="text-link" href="https://www.instagram.com/mabut.baldai/">Instagram <span aria-hidden="true">→</span></a>
+  </footer>
+</body>
+</html>
